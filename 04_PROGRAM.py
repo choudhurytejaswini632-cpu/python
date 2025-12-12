@@ -1,0 +1,12 @@
+x=float(input("Enter first number:"))
+y=float(input("Enter second number:"))
+sum=x+y
+sub=x-y
+mul=x*y
+mod=x%y
+div=x/y
+print("sum=",sum)
+print("sub=",sub)
+print("mul=",mul)
+print("div=",div)
+print("mod=",mod)
